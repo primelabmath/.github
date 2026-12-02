@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/primelabmath/.github/main/profile/prime-avatar.png" width="72" height="72" alt="Prime summation mark">
+<img src="https://raw.githubusercontent.com/primelabmath/.github/main/profile/prime-avatar.png?v=2" width="72" height="72" alt="Prime P-prime mark">
 
 # Prime
 
