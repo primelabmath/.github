@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/primelabmath/.github/main/profile/sequent-lab-generative.png" width="72" height="72" alt="Sequent Lab generative mark">
+<img src="https://raw.githubusercontent.com/primelabmath/.github/e6470450b45b0276d884ee1ae6ac079b0e8cd975/profile/sequent-lab-sum.png" width="72" height="72" alt="Sequent Lab summation mark">
 
 # Sequent Lab
 
