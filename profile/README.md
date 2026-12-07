@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/primelabmath/.github/e6470450b45b0276d884ee1ae6ac079b0e8cd975/profile/sequent-lab-sum.png" width="72" height="72" alt="Sequent Lab summation mark">
+<img src="https://raw.githubusercontent.com/primelabmath/.github/9195495a31b56b81307f3375ed57f2c01bdb36a5/profile/sequent-lab-logo.png" width="72" height="72" alt="Sequent Lab violet turnstile logo">
 
 # Sequent Lab
 
