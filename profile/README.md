@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/primelabmath/.github/main/profile/sequent-lab-mark.png" width="72" height="72" alt="Sequent Lab turnstile mark">
+<img src="https://raw.githubusercontent.com/primelabmath/.github/main/profile/sequent-lab-sl.png" width="72" height="72" alt="Sequent Lab SL monogram">
 
 # Sequent Lab
 
